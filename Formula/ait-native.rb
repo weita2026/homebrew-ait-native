@@ -5,11 +5,11 @@ class AitNative < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "64437112f7a9f650cf04df612ea07994c5d538981bcd665d92899ebc1e294d8b"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "84c86ca7093c11b7aaa390d4ce5dfec60c0a6962202e52f7ad3fe8ca086c06e4"
     elsif Hardware::CPU.intel?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "90bda36855ea58af475558788195d07ecc5659b1ef3ded47740cd746ef749c30"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "4715f65d07d0caea269ab63b298f5e9bcb7337a56d1e32b2603ef9ae6cf8d24d"
     else
       odie "unsupported CPU architecture"
     end
@@ -17,11 +17,11 @@ class AitNative < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c5ce7952d70f2b2ff844466a660a1c94f8a47a7ffc7c19e9c09e78cad65a1779"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5f797c6669ddea5928382593e7366e2b7d3f2ce81bd53abd1408d401fea023f2"
     elsif Hardware::CPU.intel?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "30bdb29715d4580ad1be6ac9c56301c760ee0eb24127592096a71be4127fd64d"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4d8f538fdafce3972d0adba7a454443e251e832ce06462a50ace57df89674e86"
     else
       odie "unsupported CPU architecture"
     end
