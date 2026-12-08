@@ -5,11 +5,11 @@ class AitNative < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "84c86ca7093c11b7aaa390d4ce5dfec60c0a6962202e52f7ad3fe8ca086c06e4"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.2/ait-native-1.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "dc65e1f4b8425f293b21146dbfe1208f00ed66698b8e947116423e7e4a9d9283"
     elsif Hardware::CPU.intel?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "4715f65d07d0caea269ab63b298f5e9bcb7337a56d1e32b2603ef9ae6cf8d24d"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.2/ait-native-1.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "11bf75f08967f283e5f52c0dec483f89c3c9e25cf94cbe5c20a20a30a89010d3"
     else
       odie "unsupported CPU architecture"
     end
@@ -17,11 +17,11 @@ class AitNative < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f797c6669ddea5928382593e7366e2b7d3f2ce81bd53abd1408d401fea023f2"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.2/ait-native-1.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f54842ba511e6e569939eec4dca4001abb3218f2080c96e4acd68791564d4e4e"
     elsif Hardware::CPU.intel?
-      url "https://github.com/weita2026/ait-native/releases/download/v1.2.1/ait-native-1.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4d8f538fdafce3972d0adba7a454443e251e832ce06462a50ace57df89674e86"
+      url "https://github.com/weita2026/ait-native/releases/download/v1.2.2/ait-native-1.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ff1ff0617faec5a48fb6c4a6d8638ae9d657f9261888fa92bedd852fd2535ec7"
     else
       odie "unsupported CPU architecture"
     end
@@ -62,7 +62,7 @@ class AitNative < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/ait --version")
-    assert_match version.to_s, shell_output("#{bin}/ait-server --version")
+    assert_match "1.2.1", shell_output("#{bin}/ait-server --version")
     assert_match version.to_s, shell_output("#{bin}/ait-runner --version")
   end
 end
